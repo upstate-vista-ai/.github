@@ -1,82 +1,65 @@
-# VISTA-AI
+<!-- Banner or icon goes here once the icon is chosen:
+<p align="center"><img src="https://raw.githubusercontent.com/upstate-vista-ai/.github/HEAD/profile/banner.svg" alt="VISTA-AI" width="720"></p>
+-->
 
-### Upstate Center for Biomedical Computing
+<h1 align="center">VISTA-AI</h1>
 
-**Vision · Imaging · Simulation · Technology · Analytics · Artificial Intelligence**
+<p align="center">
+  <strong>Upstate Center for Biomedical Computing</strong><br>
+  Vision · Imaging · Simulation · Technology · Analytics · Artificial Intelligence<br>
+  SUNY Upstate Medical University · Syracuse, New York
+</p>
 
-**SUNY Upstate Medical University | Syracuse, New York**
+<p align="center">
+  Shared computing, software, and expertise for biomedical research at Upstate.
+</p>
 
-[About](#about-vista-ai) · [Research areas](#research-and-technology-areas) · [Resources](#resource-directory) · [Reproducibility](#reproducible-research) · [Training](#education-and-training) · [Collaboration](#collaboration-and-access)
+<br>
 
-## About VISTA-AI
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/about.md">About</a></h3>
+      Mission, scope, and how we approach reproducible research.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/research-areas.md">Research areas</a></h3>
+      Genomics, molecular simulation, imaging, machine learning, and more.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/computing.md">Computing</a></h3>
+      GPU servers and the software environments that run on them.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/resources.md">Resources</a></h3>
+      Workflows, user guides, and documentation, with current status.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/training.md">Training</a></h3>
+      Tutorials, example workflows, and installation guides.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/access.md">Collaboration and access</a></h3>
+      Who can use VISTA-AI and how to get started.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <h3><a href="https://github.com/upstate-vista-ai/.github/blob/HEAD/docs/software.md">Software</a></h3>
+      Open-source tools you can download and run, starting with <a href="https://github.com/Phasor-population-hmm/PHASOR">PHASOR</a> for population analysis of retinal multielectrode array recordings.
+    </td>
+  </tr>
+</table>
 
-The VISTA-AI Upstate Center for Biomedical Computing brings together computational science, advanced imaging, quantitative analysis, molecular modeling, and artificial intelligence to advance biomedical research.
+<br>
 
-Our mission is to facilitate the integration of computational approaches into experimental biomedical science through collaboration, technology development, education, and scientific discovery. We emphasize accessible computational resources, quantitative rigor, reproducible workflows, and sustainable research infrastructure.
+<p align="center">
+  <strong>Open to everyone:</strong> PHASOR<br>
+  <strong>Available to authorized users:</strong> RNASeq workflows · Molecular dynamics
+</p>
 
-This GitHub organization serves as a central resource for software, documentation, computational protocols, training materials, and collaborative research projects.
-
-## Research and Technology Areas
-
-| Area | Applications |
-| --- | --- |
-| Bioinformatics and genomics | Sequence analysis, genome annotation, transcriptomics, comparative genomics, integrative analysis of biological datasets |
-| Molecular modeling and simulation | Protein structure, molecular dynamics, protein–DNA interactions, membrane systems |
-| Artificial intelligence and machine learning | Biomedical image analysis, predictive modeling, deep learning |
-| Biomedical computing | GPU computing, scientific software, computational infrastructure, data management |
-| Quantitative analysis | Statistical modeling, experimental design, scientific visualization |
-| Advanced imaging | Fluorescence microscopy, live-cell imaging, image processing, quantitative microscopy |
-| Single particle tracking | Particle detection and localization, trajectory analysis, molecular motion in living cells |
-
-## Resource Directory
-
-RNASeq and Molecular Dynamics resources are available to authorized users. Public documentation and additional workflows are under development. For access inquiries, contact [vistaai@upstate.edu](mailto:vistaai@upstate.edu).
-
-| Resource | Content | Status |
-| --- | --- | --- |
-| Getting started | Introduction to VISTA-AI computational resources | Planned |
-| Computing infrastructure | Computing capabilities and general resource descriptions | Planned |
-| User guides | Approved access guidance and computational workflows | Planned |
-| Software environments | Python, Conda, scientific libraries, reproducible environments | Planned |
-| Bioinformatics and genomics | Sequence analysis, genomic and transcriptomic workflows, annotation, data integration | RNASeq available to authorized users; additional resources planned |
-| RNASeq | RNA sequencing analysis workflows and documentation | Available to authorized users |
-| Molecular dynamics | System preparation, simulation, validation, trajectory analysis | Available to authorized users |
-| Imaging and microscopy | Image processing and quantitative analysis protocols | Planned |
-| Single particle tracking | Detection, localization, tracking, simulation, analysis | Planned |
-| AI and machine learning | Model development, training, inference, evaluation | Planned |
-| Data management | Organization, storage, backup, archival practices | Planned |
-| Education and training | Tutorials, workshops, instructional materials | Planned |
-| Research repositories | Public software and collaborative research projects | Planned |
-
-A searchable documentation portal is a future goal. Its location will be linked here once published and verified.
-
-## Computational Resources
-
-VISTA-AI aims to support GPU-accelerated scientific computing, molecular simulation, microscopy image processing, machine learning, and biomedical data analysis through documented software environments and research data practices. VISTA-AI currently has two high-performance research computing servers in the Research Computing Cluster (RCC), with additional computing resources available on request.
-
-Detailed descriptions, availability, access requirements, and operating procedures will be provided in the associated documentation as it becomes available.
-
-## Reproducible Research
-
-We promote version-controlled software, documented computational environments, transparent analytical methods, validation and benchmarking, standardized data organization, and responsible research data management.
-
-Where possible, workflows should include example datasets, validation procedures, and references to relevant scientific literature.
-
-## Education and Training
-
-VISTA-AI aims to support researchers at all levels of computational experience, from introductory scientific programming to advanced simulation and machine learning. Planned materials include practical tutorials, example workflows, and software installation guides.
-
-## Collaboration and Access
-
-VISTA-AI encourages interdisciplinary collaboration among investigators, research staff, students, and computational scientists.
-
-Public repositories and documentation are available to the broader research community. Access to institutional computing resources, restricted repositories, and collaborative projects is managed separately through appropriate authorization.
-
-For questions about VISTA-AI resources, collaboration, or contributing, contact [vistaai@upstate.edu](mailto:vistaai@upstate.edu).
-
----
-
-**VISTA-AI Upstate Center for Biomedical Computing**  
-SUNY Upstate Medical University · Syracuse, New York
-
-*Integrating computation, technology, and quantitative science to advance biomedical research.*
+<p align="center">
+  Questions or access requests: <a href="mailto:vistaai@upstate.edu">vistaai@upstate.edu</a>
+</p>
